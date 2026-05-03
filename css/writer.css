@@ -1,0 +1,98 @@
+/* ============================================
+   LUMINA - CREATIVE SUITE (WRITER) STYLES
+   ============================================ */
+
+.writer-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.writer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.editor-surface {
+    background: var(--bg-card);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 60px;
+    min-height: 70vh;
+    box-shadow: var(--glass-shadow);
+}
+
+.editor-title-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--glass-border);
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+.editor-title-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.editor-textarea {
+    width: 100%;
+    min-height: 50vh;
+    background: transparent;
+    border: none;
+    color: var(--text-main);
+    font-family: var(--font-reader);
+    font-size: 20px;
+    line-height: 1.8;
+    resize: none;
+}
+
+.editor-textarea:focus {
+    outline: none;
+}
+
+.writer-toolbar {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    padding: 15px 30px;
+    border-radius: 100px;
+    z-index: 1000;
+}
+
+.ai-assistant-bubble {
+    position: fixed;
+    bottom: 120px;
+    right: 40px;
+    width: 300px;
+    padding: 20px;
+    border-radius: var(--radius-md);
+    background: var(--secondary);
+    border: 1px solid var(--primary);
+    box-shadow: 0 0 30px rgba(157, 78, 221, 0.3);
+}
+
+.ai-bubble-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.ai-suggest {
+    font-size: 13px;
+    font-style: italic;
+    opacity: 0.9;
+}
